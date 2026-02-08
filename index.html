@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+	<head>
+		<title>NSSquare</title>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    
+        <script type="module" crossorigin src="./assets/main-ffe1ebaf.js"></script>
+        <link rel="stylesheet" href="./assets/index-9ac42a2c.css">
+      </head> 
+      <main class="message-board-section">
+  <h2 id="boardHeader">Message Board</h2>
+  <!-- Create Message Button (replaces form + char count) -->
+      <button id="openCreateModal" class="create-btn">
+        Send a Message!
+      </button>
+
+      <div class="message-board"></div>
+
+      <!-- CREATE MESSAGE MODAL -->
+      <div id="createModal" class="hidden">
+        <div class="create-paper">
+          <h3>Send a Message!</h3>
+
+          <form id="messageForm">
+            <input
+              type="text"
+              id="toInput"
+              placeholder="To..."
+              maxlength="20"
+              required
+            />
+
+            <input
+              type="text"
+              id="fromInput"
+              placeholder="From..."
+              maxlength="20"
+              required
+            />
+
+            <input
+              type="text"
+              id="messageInput"
+              placeholder="Type Your Message..."
+              required
+            />
+
+            <!-- Plane Style Selector -->
+            <div class="plane-selector">
+              <p>Design Your Plane!</p>
+            
+            <!-- Plane Preview  -->
+            <div class="plane-preview">
+              <div class="preview-text" id="previewTo">To...</div>
+              <div class="preview-plane" id="previewPlane"></div>
+           </div>
+
+        <div class="plane-options">
+          <button type="button" class="plane-option active" data-plane="plane_white.gif">
+            Classic
+          </button>
+          <button type="button" class="plane-option" data-plane="plane_red.gif">
+            Red
+          </button>
+          <button type="button" class="plane-option" data-plane="fighter_jet_ilab.gif">
+            Fighter Jet
+          </button>
+        </div>
+      </div>
+
+            <div class="create-actions">
+              <button type="submit">Post</button>
+              <button type="button" id="closeCreateModal">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+  <div id="paperModal" class="hidden">
+  <div class="paper">
+    <h3 id="paperTo"></h3>
+    <p id="paperMessage"></p>
+    <h3 id="paperFrom"></h3>
+    <button id="closePaper">Close</button>
+  </div>
+</div>
+</main>
+        
+      </body>
+    </html>
